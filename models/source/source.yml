@@ -1,0 +1,28 @@
+version: 2
+
+sources:
+  - name: raw_bi_car
+    database: DATABUSTER_SAMPLE
+    schema: PUBLIC
+    tables:
+      - name: CAR_SALES
+        description: Tabla ventas desde la Base de Datos.
+        columns:
+          - name:  DATE
+            description: "Fecha de compra"
+          - name: SALESPERSON 
+            description: "Vendedor"
+          - name: CUSTOMERNAME
+            description: "Comprador del coche"
+          - name: CARMAKE
+            description: "Nombre marca coche"
+          - name: CARMODEL
+            description: "Nombre modelo coche"
+          - name: CARYEAR
+            description: "Año del coche"
+          - name: SALESPRICE
+            description: "Precio del coche"
+          - name: COMMISSIONRATE
+            description: "Comisión del vendedor"
+          - name: COMISSIONEARNED
+            description: "Cantidad de comisión ganada"
